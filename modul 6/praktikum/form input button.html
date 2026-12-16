@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <SCRIPT language = "Javascript">
+            function test () {
+                var val1 = document.kirim.T1.value
+                if (val1%2==0)
+                document.kirim.T2.value = "bilangan genap"
+            else
+            document.kirim.T2.value = "bilangan ganjil"
+            }
+        </SCRIPT>
+        <body>
+            <form method = "POST" name "kirim">
+                <p>BIL <input type = "text" name = "T1" size = "20">
+                MERUPAKAN BIL <input type = "text" name = "T2" size = "20">
+            </p>
+            <p><input type = "button" value = "TEBAK" name = "B1" onclick = test()>
+            </p>
+            </form>
+        </body>
+    </head>
+</html>
+<HTML>
+    <HEAD>
+        <TITLE>Objek document</TITLE>
+    </HEAD>
+    <BODY>
+        <SCRIPT LANGUAGE = "JavaScript">
+            //<!-
+            function ubahWarnaLB(warna) {
+                document.bgColor = warna;
+            }
+            function ubahWarnaLD(warna) {
+                document.fgColor = warna;
+            }
+            //->
+        </SCRIPT>
+        <H1>TES</H1>
+         <FORM>
+            <INPUT TYPE = "BUTTON"
+            VALUE = "Latar Belakang Hijau"
+            onClick = "ubahWarnaLB('GREEN')">
+            <INPUT TYPE = "BUTTON"
+            VALUE = "Latar Belakang Putih"
+            onClick = "ubahWarnaLB('WHITE')">
+            <INPUT TYPE = "BUTTON"
+            VALUE = "Teks Kuning"
+            onClick = "ubahWarnaLD('YELLOW')">
+            <INPUT TYPE = "BUTTON"
+            VALUE = "Teks Biru"
+            onClick = "ubahWarnaLD('BLUE')">
+         </FORM> TIF FT UNIPMA
+    </BODY>
+</HTML>

@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>kalkulator sederhana</title>
+        <SCRIPT language = "Javascript">
+            function tambah () {
+                var bil1 = Number(document.kirim.T1.value);
+                var bil2 = Number(document.kirim.T2.value);
+                document.kirim.THasil.value = bil1 + bil2;
+            }
+            function kurang () {
+                var bil1 = Number(document.kirim.T1.value);
+                var bil2 = Number(document.kirim.T2.value);
+                document.kirim.THasil.value = bil1 - bil2;
+            }
+            function kali () {
+                var bil1 = Number(document.kirim.T1.value);
+                var bil2 = Number(document.kirim.T2.value);
+                document.kirim.THasil.value = bil1 * bil2;
+            }
+            function bagi () {
+                var bil1 = Number(document.kirim.T1.value);
+                var bil2 = Number(document.kirim.T2.value);
+                document.kirim.THasil.value = bil1 / bil2;
+            }
+        </SCRIPT>
+        </head>
+        <body>
+            <form method = "POST" name = "kirim">
+                <p>Bil1 <input type = "text" name = "T1" size = "20">
+                Bil2 <input type = "text" name = "T2" size = "20">
+            </p>
+            <p><input type = "button" value = "+" name = "B1" onclick = "tambah()">
+                <input type = "button" value = "-" name = "B2" onclick = "kurang()">
+                <input type = "button" value = "*" name = "B3" onclick = "kali()">
+                <input type = "button" value = "/" name = "B4" onclick = "bagi()">
+            </p>
+            <p>Hasil <input type = "text" name = "THasil" size= "20" ></p>
+            </form>
+        </body>
+</html>

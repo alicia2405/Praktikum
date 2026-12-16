@@ -1,0 +1,54 @@
+<HTML>
+    <HEAD>
+        <TITLE>Contoh Program Javascript</TITLE>
+    </HEAD>
+    <SCRIPT language = "Javascript">
+        function test ()
+        {
+            var nilai = Number(window.prompt("Input Nilai (0-100) : ", 0))
+            switch (true)
+            {
+                case (nilai >= 0 && nilai <= 40): 
+                    document.write ("E")
+                break
+                case (nilai >= 41 && nilai <= 55): 
+                    document.write ("D")
+                break
+                case (nilai >= 56 && nilai <= 60): 
+                    document.write ("C")
+                break
+                case (nilai >= 61 && nilai <= 65): 
+                    document.write ("BC")
+                break
+                case (nilai >= 66 && nilai <= 70): 
+                    document.write ("B")
+                break
+                case (nilai >= 71 && nilai <= 80): 
+                    document.write ("AB")
+                break
+                case (nilai >= 81 && nilai <= 100): 
+                    document.write ("A")
+                break
+                default :
+                document.write("nilai tidak valid")
+            }
+        }
+    </SCRIPT>
+    <BODY>
+        <input type = "button" name = "button1" value = "switch"
+        onclick = "test()">
+    </BODY>
+</HTML>
+<HTML>
+    <HEAD>
+        <TITLE>Contoh Program Javascript</TITLE>
+    </HEAD>
+    <BODY>
+        <SCRIPT language = "Javascript">
+            //<!-
+            for (x=0; x<=10; x++)
+            document.write(x+"<br>")
+        //->
+        </SCRIPT>
+    </BODY>
+</HTML>TIF FT UNIPMA
