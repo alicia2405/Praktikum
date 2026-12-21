@@ -1,12 +1,28 @@
 <?php
+include 'koneksi.php';
 
-incude 'koneksi.php';
-$npm = $_POST['npm'];
-$nama = $_POST['nama'];
-$alamat = $_POST['alamat'];
-$kelas = $_POST['kelas'];
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $npm    = trim($_POST['npm'] ?? '');
+    $nama   = trim($_POST['nama'] ?? '');
+    $alamat = trim($_POST['alamat'] ?? '');
+    $kelas  = trim($_POST['kelas'] ?? '');
 
-mysql_query("UPDATE mahasiswa SET nama = '$nama',
-alamat = '$alamat', kelas = '$kelas' WHERE npm = '$npm'");
+    if ($npm !== '') {
+        $stmt = mysqli_prepare(
+            $koneksi,
+            "UPDATE mahasiswa SET nama = ?, alamat = ?, kelas = ? WHERE npm = ?"
+        );
+        mysqli_stmt_bind_param($stmt, "ssss", $nama, $alamat, $kelas, $npm);
 
-header("location:index.php?pesan=update");
+        if (!mysqli_stmt_execute($stmt)) {
+            die("Gagal mengupdate data: " . mysqli_stmt_error($stmt));
+        }
+        mysqli_stmt_close($stmt);
+    }
+
+    header("Location: index.php?pesan=update");
+    exit;
+}
+
+header("Location: index.php");
+exit;
